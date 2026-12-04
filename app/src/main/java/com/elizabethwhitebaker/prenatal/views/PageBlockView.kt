@@ -44,22 +44,37 @@ fun PageBlockView(block: PageBlock) {
             }
         }
 
+        is PageBlock.HorizontalRuleBlock -> {
+            HorizontalDivider()
+        }
+
         is PageBlock.ListBlock -> {
             ListView(block)
         }
 
-        is PageBlock.HorizontalRuleBlock -> {
-            HorizontalDivider()
+        is PageBlock.BoxedTextBlock -> {
+            Text("TODO Implement! Type ${block::class.simpleName}")
         }
 
         is PageBlock.ChipsBlock -> {
             ChipsView(block)
         }
 
-        // TODO remove this later, probably
-        else -> {
+        is PageBlock.AccordionBlock -> {
+            AccordionView(block)
+        }
+
+        is PageBlock.InputBlock -> {
+            InputView(block)
+        }
+
+        // TODO Remove this if it proves to never be used
+        is PageBlock.NavigationButtonBlock -> {
             Text("TODO Implement! Type ${block::class.simpleName}")
         }
 
+        is PageBlock.ShowIfSavedBlock -> {
+            Text("TODO Implement! Type ${block::class.simpleName}")
+        }
     }
 }

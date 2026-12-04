@@ -43,6 +43,7 @@ fun ChipsView(
                         // If the choice is being selected and multi-select is disabled, clear all selections then set this choice true
                         blockState.choicesMap.mapValues { false }.plus(Pair(choiceName, true))
                     }
+                    // Setting the state like this appears to re-propagate to the block, so it works as expected
                     viewModel.setBlockState(chipsBlock.savedName, ChipsState(newChoices))
                 }
             ) {
