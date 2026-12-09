@@ -68,9 +68,8 @@ fun PageBlockView(block: PageBlock) {
             InputView(block)
         }
 
-        // TODO Remove this if it proves to never be used
         is PageBlock.NavigationButtonBlock -> {
-            Text("TODO Implement! Type ${block::class.simpleName}")
+            NavigationButtonView(block)
         }
 
         is PageBlock.ShowIfSavedBlock -> {

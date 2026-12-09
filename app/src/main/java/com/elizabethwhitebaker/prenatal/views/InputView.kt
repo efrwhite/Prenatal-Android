@@ -33,6 +33,7 @@ fun InputView(
     }
 
     // TODO Make this respect the size property of the block, somehow
+    // TODO Should this stretch to width?
     TextField(
         state = textInputState,
         label = { Text(inputBlock.watermark) }
@@ -42,6 +43,7 @@ fun InputView(
         snapshotFlow { textInputState.text.toString() }.collectLatest {
             // Whenever the input is changed, it's saved into the block state
             // This works even if you type and immediately press skip or save
+            // TODO Could remove (would need a new function) if empty, but is that worth doing here...?
             viewModel.setBlockState(inputBlock.savedName, InputState(it))
         }
     }
