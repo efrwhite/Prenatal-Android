@@ -51,9 +51,13 @@ fun AccordionView(
     // Spacer between the choices and information
     // Arbitrary value copied from an iOS default margin; likely could be changed
     // TODO This _has_ to account for display scaling...
-    Spacer(modifier = Modifier.height(16.dp))
+    val spacingValue = 16.dp
 
+    Spacer(modifier = Modifier.height(spacingValue))
+
+    // TODO This is incredibly similar to SessionView; can we modularize it?
     for (element in currentChoice?.elements ?: accordionBlock.defaultElements) {
         PageBlockView(element)
+        Spacer(modifier = Modifier.height(spacingValue))
     }
 }
