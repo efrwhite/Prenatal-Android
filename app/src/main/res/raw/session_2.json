@@ -232,9 +232,15 @@
           }
         },
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Care is physical and emotional."
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Care is physical and emotional."
+                }
+              }
+            ]
           }
         }
       ],
@@ -269,9 +275,15 @@
           }
         },
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Your calm voice and touch can help baby settle."
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Your calm voice and touch can help baby settle."
+                }
+              }
+            ]
           }
         }
       ],
@@ -301,9 +313,25 @@
           }
         },
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "A crying baby is not giving you a hard time. The baby is having a hard time. Save it to My Plan."
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "A crying baby is not giving you a hard time."
+                }
+              },
+              {
+                "text": {
+                  "data": "The baby is having a hard time."
+                }
+              },
+              {
+                "text": {
+                  "data": "Save it to My Plan."
+                }
+              }
+            ]
           }
         }
       ],
@@ -333,9 +361,20 @@
           }
         },
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "They are showing a need in the only way they can. Save it to My Plan."
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "They are showing a need in the only way they can."
+                }
+              },
+              {
+                "text": {
+                  "data": "Save it to My Plan."
+                }
+              }
+            ]
           }
         }
       ],
@@ -567,9 +606,15 @@
           }
         },
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Noticing cues early can make it easier to respond before a baby gets very upset."
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Noticing cues early can make it easier to respond before a baby gets very upset."
+                }
+              }
+            ]
           }
         },
         {
@@ -737,9 +782,15 @@
           }
         },
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Care means learning about your own baby and what they need."
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Care means learning about your own baby and what they need."
+                }
+              }
+            ]
           }
         }
       ],

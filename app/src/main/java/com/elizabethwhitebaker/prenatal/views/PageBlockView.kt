@@ -52,8 +52,8 @@ fun PageBlockView(block: PageBlock) {
             ListView(block)
         }
 
-        is PageBlock.BoxedTextBlock -> {
-            Text("TODO Implement! Type ${block::class.simpleName}")
+        is PageBlock.BoxedBlock -> {
+            BoxedView(block)
         }
 
         is PageBlock.ChipsBlock -> {

@@ -723,9 +723,15 @@
       "progress": 76,
       "blocks": [
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Pause and Name"
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Pause and Name"
+                }
+              }
+            ]
           }
         },
         {
@@ -772,9 +778,15 @@
       "progress": 80,
       "blocks": [
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Pause and Name: Pause"
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Pause and Name: Pause"
+                }
+              }
+            ]
           }
         },
         {
@@ -804,9 +816,15 @@
       "progress": 84,
       "blocks": [
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Pause and Name: Notice"
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Pause and Name: Notice"
+                }
+              }
+            ]
           }
         },
         {
@@ -836,9 +854,15 @@
       "progress": 88,
       "blocks": [
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Pause and Name: Name It"
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Pause and Name: Name It"
+                }
+              }
+            ]
           }
         },
         {
@@ -863,9 +887,15 @@
       "progress": 92,
       "blocks": [
         {
-          "boxedText": {
-            "backgroundColor": "COLOR",
-            "data": "Pause and Name: Try It"
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Pause and Name: Try It"
+                }
+              }
+            ]
           }
         },
         {
