@@ -1,5 +1,6 @@
 package com.elizabethwhitebaker.prenatal.session
 
+import com.elizabethwhitebaker.prenatal.session.displayType.DisplayType
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -37,14 +38,16 @@ sealed class PageBlock {
     @Serializable
     @SerialName("chips")
     data class ChipsBlock(
-        val multiSelect: Boolean,
         val savedName: String,
-        val choices: List<String>
+        val displayType: DisplayType,
+        val choices: List<String>,
+        val multiSelect: Boolean
     ) : PageBlock()
 
     @Serializable
     @SerialName("accordion")
     data class AccordionBlock(
+        val displayType: DisplayType,
         val choices: List<AccordionChoice>,
         val defaultElements: List<PageBlock>
     ) : PageBlock()

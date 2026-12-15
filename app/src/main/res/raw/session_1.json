@@ -175,11 +175,12 @@
         },
         {
           "chips": {
-            "multiSelect": false,
             "savedName": "emotional_feeling_chip",
+            "displayType": "wrappedRow",
             "choices": [
               "calm", "frustrated", "tired", "scared", "excited", "hopeful", "confused", "happy", "other"
-            ]
+            ],
+            "multiSelect": false
           }
         }
       ],
@@ -288,6 +289,7 @@
       "blocks": [
         {
           "accordion": {
+            "displayType": "singleRow",
             "choices": [
               {
                 "icon": "",
@@ -510,11 +512,12 @@
         },
         {
           "chips": {
-            "multiSelect": true,
             "savedName": "parental_feeling_chip",
+            "displayType": "wrappedRow",
             "choices": [
               "hopeful", "nervous", "excited", "mixed", "numb", "frustrated", "not sure", "happy", "other"
-            ]
+            ],
+            "multiSelect": true
           }
         }
       ],
@@ -545,11 +548,12 @@
         },
         {
           "chips": {
-            "multiSelect": false,
             "savedName": "_one_message_chip",
+            "displayType": "singleColumn",
             "choices": [
               "Carry forward", "Change", "Leave behind"
-            ]
+            ],
+            "multiSelect": false
           }
         }
       ],
@@ -926,11 +930,12 @@
         },
         {
           "chips": {
-            "multiSelect": false,
             "savedName": "need_noticed_chip",
+            "displayType": "wrappedRow",
             "choices": [
               "food", "water", "meds", "rest", "appointment", "support", "not sure", "other"
-            ]
+            ],
+            "multiSelect": false
           }
         }
       ],

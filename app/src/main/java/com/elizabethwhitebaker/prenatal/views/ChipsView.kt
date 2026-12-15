@@ -1,17 +1,14 @@
 package com.elizabethwhitebaker.prenatal.views
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.material3.FilledTonalToggleButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.elizabethwhitebaker.prenatal.ChipsState
 import com.elizabethwhitebaker.prenatal.session.PageBlock
+import com.elizabethwhitebaker.prenatal.views.displayTypeView.DisplayTypeView
 
 @Composable
 fun ChipsView(
@@ -26,12 +23,7 @@ fun ChipsView(
         blockState = ChipsState(chipsBlock.choices)
     }
 
-    FlowRow(
-        // 10dp is an arbitrary figure here; just ensures the buttons don't touch
-        // TODO this _has_ to account for display scaling...
-        horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
-        verticalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterVertically)
-    ) {
+    DisplayTypeView(chipsBlock.displayType) { modifier ->
         for ((choiceName, choiceSelected) in blockState.choicesMap) {
             FilledTonalToggleButton(
                 checked = choiceSelected,
@@ -45,7 +37,8 @@ fun ChipsView(
                     }
                     // Setting the state like this appears to re-propagate to the block, so it works as expected
                     viewModel.setBlockState(chipsBlock.savedName, ChipsState(newChoices))
-                }
+                },
+                modifier = modifier
             ) {
                 Text(choiceName)
             }
