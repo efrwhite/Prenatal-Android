@@ -1,6 +1,7 @@
 package com.elizabethwhitebaker.prenatal.session
 
 import com.elizabethwhitebaker.prenatal.session.actionButton.ActionButton
+import com.elizabethwhitebaker.prenatal.session.serializers.SessionSerializer
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
