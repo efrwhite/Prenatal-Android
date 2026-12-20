@@ -1,5 +1,9 @@
 package com.elizabethwhitebaker.prenatal.session
 
+import androidx.compose.ui.graphics.Color
+import com.elizabethwhitebaker.prenatal.session.displayType.DisplayType
+import com.elizabethwhitebaker.prenatal.session.serializers.ColorSerializer
+import com.elizabethwhitebaker.prenatal.session.serializers.SessionSerializer
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -30,21 +34,27 @@ sealed class PageBlock {
     data object HorizontalRuleBlock : PageBlock()
 
     @Serializable
-    @SerialName("boxedText")
-    // TODO is color a String, though?
-    data class BoxedTextBlock(val backgroundColor: String, val data: String) : PageBlock()
+    @SerialName("boxed")
+    data class BoxedBlock(
+        // Color does not have a default serialization implementation, so have to specify
+        @Serializable(ColorSerializer::class)
+        val backgroundColor: Color,
+        val elements: List<PageBlock>
+    ) : PageBlock()
 
     @Serializable
     @SerialName("chips")
     data class ChipsBlock(
-        val multiSelect: Boolean,
         val savedName: String,
-        val choices: List<String>
+        val displayType: DisplayType,
+        val choices: List<String>,
+        val multiSelect: Boolean
     ) : PageBlock()
 
     @Serializable
     @SerialName("accordion")
     data class AccordionBlock(
+        val displayType: DisplayType,
         val choices: List<AccordionChoice>,
         val defaultElements: List<PageBlock>
     ) : PageBlock()

@@ -33,6 +33,7 @@ fun SingleSessionDemo() {
 
             val resources = LocalResources.current
             val articleStream = resources.openRawResource(R.raw.session_1)
+            //val articleStream = resources.openRawResource(R.raw.session_2)
             val articleJSON = articleStream.bufferedReader().use { it.readText() }
             var session: Session? = null
 

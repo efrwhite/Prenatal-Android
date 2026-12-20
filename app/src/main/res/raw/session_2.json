@@ -1,0 +1,917 @@
+{
+  "uuid": "2476629d-971f-4b80-b08c-73c136831d9b",
+  "title": "Building Safe Beginnings",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "audio": "FILLER.mp3",
+      "progress": 1,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_1"
+          }
+        },
+        {
+          "title": {
+            "data": "What we will learn today"
+          }
+        },
+        {
+          "text": {
+            "data": "Today, you will learn what babies need, how babies show needs, and how to notice, wonder, and respond."
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Start Session 2"
+      }
+    },
+    {
+      "pageNumber": 2,
+      "audio": "FILLER.mp3",
+      "progress": 7,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_2"
+          }
+        },
+        {
+          "title": {
+            "data": "What babies need and how babies show it"
+          }
+        },
+        {
+          "text": {
+            "data": "Babies need care. Their cues are signs that help show what they need."
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Keep going"
+      }
+    },
+    {
+      "pageNumber": 3,
+      "audio": "FILLER.mp3",
+      "progress": 15,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_3"
+          }
+        },
+        {
+          "title": {
+            "data": "Babies need adults"
+          }
+        },
+        {
+          "text": {
+            "data": "Babies are born needing adults for food, warmth, safety, comfort, and help calming down."
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Keep going"
+      }
+    },
+    {
+      "pageNumber": 4,
+      "audio": "FILLER.mp3",
+      "progress": 21,
+      "blocks": [
+        {
+          "title": {
+            "data": "Tap a need"
+          }
+        },
+        {
+          "text": {
+            "data": "Tap one need. A short card will explain what care may look like and what signs to watch for."
+          }
+        },
+        {
+          "accordion": {
+            "displayType": "2x3table",
+            "choices": [
+              {
+                "icon": "",
+                "label": "Feeding",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "What care can look like"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "Babies eat often. Watch for hunger signs. Feeding needs change as babies grow. Ask a healthcare provider if you have questions."
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Sleep",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "What care can look like"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "Put baby on their back for every sleep. Use a firm, flat crib or bassinet with only a fitted sheet. Ask a healthcare provider about safe sleep."
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Warmth",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "What care can look like"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "Babies need help staying warm, but they can also get too hot. Use clothing that fits the room. Ask a healthcare provider if you are unsure."
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Diapering",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "What care can look like"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "Check diapers often. Change wet or dirty diapers and clean the skin gently. Ask a healthcare provider if you have questions about a rash or wet diapers."
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Medical care",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "What care can look like"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "Babies need checkups and vaccines. Call a healthcare provider when your baby seems sick or when you are worried. Call 911 for an emergency."
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Safety",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "What care can look like"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "Babies need close adult care and safe places to sleep, ride, and play. Keep smoke, medicines, sharp items, and small objects away from baby."
+                    }
+                  }
+                ]
+              }
+            ],
+            "defaultElements": [
+              {
+                "text": {
+                  "data": "Tap one to learn more. Only the selected care card will appear."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Continue session"
+      }
+    },
+    {
+      "pageNumber": 5,
+      "audio": "FILLER.mp3",
+      "progress": 36,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_5"
+          }
+        },
+        {
+          "title": {
+            "data": "Emotional needs count too"
+          }
+        },
+        {
+          "text": {
+            "data": "Babies also need comfort, attention, protection, and someone to respond when they are upset."
+          }
+        },
+        {
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Care is physical and emotional."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "That makes sense"
+      }
+    },
+    {
+      "pageNumber": 6,
+      "audio": "FILLER.mp3",
+      "progress": 42,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_5"
+          }
+        },
+        {
+          "title": {
+            "data": "Babies borrow calm"
+          }
+        },
+        {
+          "text": {
+            "data": "Newborns are still learning how to settle."
+          }
+        },
+        {
+          "text": {
+            "data": "They often need an adult’s voice, touch, feeding, rocking, or closeness to help their bodies calm down."
+          }
+        },
+        {
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Your calm voice and touch can help baby settle."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "That makes sense"
+      }
+    },
+    {
+      "pageNumber": 7,
+      "audio": "FILLER.mp3",
+      "progress": 48,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_5"
+          }
+        },
+        {
+          "title": {
+            "data": "A baby is telling you"
+          }
+        },
+        {
+          "text": {
+            "data": "Babies do not cry to be difficult or to control you."
+          }
+        },
+        {
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "A crying baby is not giving you a hard time."
+                }
+              },
+              {
+                "text": {
+                  "data": "The baby is having a hard time."
+                }
+              },
+              {
+                "text": {
+                  "data": "Save it to My Plan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Save this idea"
+      }
+    },
+    {
+      "pageNumber": 8,
+      "audio": "FILLER.mp3",
+      "progress": 54,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_5"
+          }
+        },
+        {
+          "title": {
+            "data": "Need is not bad behavior"
+          }
+        },
+        {
+          "text": {
+            "data": "A baby who cries, wakes, wants to be held, or needs help calming down is not being \"bad.\""
+          }
+        },
+        {
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "They are showing a need in the only way they can."
+                }
+              },
+              {
+                "text": {
+                  "data": "Save it to My Plan."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Save this idea"
+      }
+    },
+    {
+      "pageNumber": 9,
+      "audio": "FILLER.mp3",
+      "progress": 60,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_9"
+          }
+        },
+        {
+          "accordion": {
+            "displayType": "2x2table",
+            "choices": [
+              {
+                "icon": "",
+                "label": "Near you",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "Near you"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "These signs may mean baby wants to connect:"
+                    }
+                  },
+                  {
+                    "list": {
+                      "type": "bullet",
+                      "elements": [
+                        {
+                          "text": {
+                            "data": "calm face"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "looks at you"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "follows you with their eyes"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "smiles"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Need a break",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "Need a break"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "These signs may mean baby needs less sound, light, touch, or play:"
+                    }
+                  },
+                  {
+                    "list": {
+                      "type": "bullet",
+                      "elements": [
+                        {
+                          "text": {
+                            "data": "looks away"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "stiffens or arches"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "yawns"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "fusses or cries"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Hunger cues",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "Hunger cues"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "These signs may mean baby is hungry:"
+                    }
+                  },
+                  {
+                    "list": {
+                      "type": "bullet",
+                      "elements": [
+                        {
+                          "text": {
+                            "data": "hands near mouth"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "makes sucking noises"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "turns their head and opens their mouth"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "becomes restless"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Tired / body cues",
+                "elements": [
+                  {
+                    "title": {
+                      "data": "Tired / body cues"
+                    }
+                  },
+                  {
+                    "text": {
+                      "data": "These signs may mean baby is tired or uncomfortable:"
+                    }
+                  },
+                  {
+                    "list": {
+                      "type": "bullet",
+                      "elements": [
+                        {
+                          "text": {
+                            "data": "yawns or closes eyes"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "turns away"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "moves less or stiffens"
+                          }
+                        },
+                        {
+                          "text": {
+                            "data": "fusses; may need a diaper or comfort"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ],
+            "defaultElements": [
+              {
+                "title": {
+                  "data": "Tap a cue group"
+                }
+              },
+              {
+                "text": {
+                  "data": "Tap one group. A short card will show signs a baby may use and what those signs might mean."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Continue session"
+      }
+    },
+    {
+      "pageNumber": 10,
+      "audio": "FILLER.mp3",
+      "progress": 62,
+      "blocks": [
+        {
+          "title": {
+            "data": "Crying is also a cue"
+          }
+        },
+        {
+          "text": {
+            "data": "Crying can also be a \"need a break\" cue. It may follow smaller signs."
+          }
+        },
+        {
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Noticing cues early can make it easier to respond before a baby gets very upset."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "navigationButton": {
+            "text": "Review the cue groups",
+            "destination": 9
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Continue session"
+      }
+    },
+    {
+      "pageNumber": 11,
+      "audio": "FILLER.mp3",
+      "progress": 75,
+      "blocks": [
+        {
+          "title": {
+            "data": "One simple loop"
+          }
+        },
+        {
+          "image": {
+            "name": "simple_loop_1"
+          }
+        },
+        {
+          "image": {
+            "name": "simple_loop_2"
+          }
+        },
+        {
+          "image": {
+            "name": "simple_loop_3"
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "We will practice this more in next session"
+      }
+    },
+    {
+      "pageNumber": 12,
+      "audio": "FILLER.mp3",
+      "progress": 81,
+      "blocks": [
+        {
+          "title": {
+            "data": "Practice a future moment"
+          }
+        },
+        {
+          "text": {
+            "data": "Imagine this after your baby arrives: Baby turns away and stiffens while you talk or play. What might this cue mean?"
+          }
+        },
+        {
+          "accordion": {
+            "displayType": "singleColumn",
+            "choices": [
+              {
+                "icon": "",
+                "label": "Needs a quiet break",
+                "elements": [
+                  {
+                    "text": {
+                      "data": "A quiet break may help. Lower noise, wait, and see what changes."
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "May be tired",
+                "elements": [
+                  {
+                    "text": {
+                      "data": "TODO \"May be tired\""
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "May need comfort",
+                "elements": [
+                  {
+                    "text": {
+                      "data": "TODO \"May need comfort\""
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "May be hungry",
+                "elements": [
+                  {
+                    "text": {
+                      "data": "TODO \"May be hungry\""
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Not sure yet",
+                "elements": [
+                  {
+                    "text": {
+                      "data": "TODO \"Not sure yet\""
+                    }
+                  }
+                ]
+              },
+              {
+                "icon": "",
+                "label": "Look at all the cues",
+                "elements": [
+                  {
+                    "text": {
+                      "data": "TODO \"Look at all the cues\"(?)"
+                    }
+                  }
+                ]
+              }
+            ],
+            "defaultElements": [
+              {
+                "text": {
+                  "data": ""
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Continue session"
+      }
+    },
+    {
+      "pageNumber": 13,
+      "audio": "FILLER.mp3",
+      "progress": 87,
+      "blocks": [
+        {
+          "title": {
+            "data": "You will learn your baby"
+          }
+        },
+        {
+          "text": {
+            "data": "It takes time to learn what your baby’s signals mean."
+          }
+        },
+        {
+          "text": {
+            "data": "You can try something, notice what changes, and try again."
+          }
+        },
+        {
+          "boxed": {
+            "backgroundColor": "#D9A2B6",
+            "elements": [
+              {
+                "text": {
+                  "data": "Care means learning about your own baby and what they need."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Keep going"
+      }
+    },
+    {
+      "pageNumber": 14,
+      "audio": "FILLER.mp3",
+      "progress": 91,
+      "blocks": [
+        {
+          "title": {
+            "data": "A plan for later"
+          }
+        },
+        {
+          "text": {
+            "data": "After the baby arrives, there may be moments when you do not know what your baby needs."
+          }
+        },
+        {
+          "text": {
+            "data": "You can check one thing at a time."
+          }
+        },
+        {
+          "chips": {
+            "displayType": "singleColumn",
+            "savedName": "plan_for_uncertainty",
+            "choices": [
+              "Hungry?",
+              "Diaper?",
+              "Too hot/cold?",
+              "Tired or too much noise?",
+              "Play, comfort, or attention?",
+              "A safe pause for me?"
+            ],
+            "multiSelect": false
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "next",
+        "text": "Continue session"
+      }
+    },
+    {
+      "pageNumber": 15,
+      "audio": "FILLER.mp3",
+      "progress": 95,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_15"
+          }
+        },
+        {
+          "title": {
+            "data": "Your needs matter too"
+          }
+        },
+        {
+          "text": {
+            "data": "It can be hard to give care when you feel hungry, worn out, stressed, or alone."
+          }
+        },
+        {
+          "text": {
+            "data": "One small need I can notice today:"
+          }
+        },
+        {
+          "chips": {
+            "displayType": "wrappedRow",
+            "savedName": "need_noticed_chip",
+            "choices": [
+              "food", "water", "rest", "not sure"
+            ],
+            "multiSelect": false
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "skipOrNext",
+        "text": "Pick One Need"
+      }
+    },
+    {
+      "pageNumber": 16,
+      "audio": "FILLER.mp3",
+      "progress": 100,
+      "blocks": [
+        {
+          "image": {
+            "name": "graphic_page_16"
+          }
+        },
+        {
+          "title": {
+            "data": "You are learning your baby"
+          }
+        },
+        {
+          "text": {
+            "data": "Babies need food, comfort, and safety. Their cues help show what they need. You will learn your baby over time. Notice, wonder, respond, and try again."
+          }
+        },
+        {
+          "navigationButton": {
+            "text": "Review my loop",
+            "destination": 11
+          }
+        }
+      ],
+      "actionButton": {
+        "type": "finish",
+        "text": "Finish session"
+      }
+    }
+  ]
+}
